@@ -61,13 +61,6 @@
   <img src="https://skillicons.dev/icons?i=docker,git,github,linux,gcp&theme=dark" alt="Docker, Git, GitHub, Linux, and Google Cloud" />
 </p>
 
-## ✨ The GitHub side of things
-
-<p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=aditya157451&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya157451&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most-used languages" />
-</p>
-
 ## 🔭 Currently exploring
 
 `FastAPI` · `System Design` · `RAG & LLMs` · `Cloud`
