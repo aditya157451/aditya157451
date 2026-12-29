@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aditya157451/aditya157451/main/assets/profile-galaxy.svg" width="100%" alt="Aditya presenting his projects in a starry galaxy" />
-
 <p>
   <a href="https://github.com/aditya157451?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" /></a>
   <a href="https://github.com/aditya157451"><img src="https://img.shields.io/badge/FOLLOW_ME_ON_GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="Follow me on GitHub" /></a>
@@ -16,7 +14,13 @@
 
 📍 Bengaluru, India · Former Python Backend Developer Intern at **Neewee Analytics**
 
-## 🪐 A few things I've been building
+## 🛠️ Projects, built with purpose
+
+<p>From event-driven platforms to multilingual AI search, here are a few things I've been building:</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/aditya157451/aditya157451/main/assets/profile-projects.svg" width="100%" alt="Aditya at his desk, with featured project cards on his screen and his backend development toolkit" />
+</p>
 
 <table>
   <tr>
@@ -71,4 +75,5 @@ I enjoy building thoughtful software with good people. **Open to backend, full-s
   <a href="https://github.com/aditya157451"><img src="https://img.shields.io/badge/FOLLOW_ME_ON_GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="Follow me on GitHub" /></a>
   <a href="https://www.linkedin.com/in/aditya157451/"><img src="https://img.shields.io/badge/FOLLOW_ME_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Follow me on LinkedIn" /></a>
 </p>
+
 
