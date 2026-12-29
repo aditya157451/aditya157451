@@ -4,7 +4,8 @@
 
 <p>
   <a href="https://github.com/aditya157451?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" /></a>
-  <a href="https://www.linkedin.com/in/aditya157451/"><img src="https://img.shields.io/badge/LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://github.com/aditya157451"><img src="https://img.shields.io/badge/FOLLOW_ME_ON_GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="Follow me on GitHub" /></a>
+  <a href="https://www.linkedin.com/in/aditya157451/"><img src="https://img.shields.io/badge/FOLLOW_ME_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Follow me on LinkedIn" /></a>
 </p>
 
 </div>
@@ -74,6 +75,7 @@
 I enjoy building thoughtful software with good people. **Open to backend, full-stack, and AI application opportunities.**
 
 <p align="center">
-  <a href="https://github.com/aditya157451"><img src="https://img.shields.io/badge/Find_me_on_GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/aditya157451/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/aditya157451"><img src="https://img.shields.io/badge/FOLLOW_ME_ON_GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="Follow me on GitHub" /></a>
+  <a href="https://www.linkedin.com/in/aditya157451/"><img src="https://img.shields.io/badge/FOLLOW_ME_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Follow me on LinkedIn" /></a>
 </p>
+
